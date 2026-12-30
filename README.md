@@ -25,7 +25,7 @@ FocusBoard is a clean, local-first task board for planning a day, keeping priori
 ### Install and run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/focusboard.git
+git clone https://github.com/malikhamidrazakhan-ship-it/focusboard.git
 cd focusboard
 npm install
 npm run dev
